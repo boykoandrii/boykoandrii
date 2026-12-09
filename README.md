@@ -79,10 +79,7 @@
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:326CE5&height=100&section=footer" width="100%" alt="">
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boykoandrii/boykoandrii/output/github-contribution-grid-snake-dark.svg?v=3">
-    <img src="https://raw.githubusercontent.com/boykoandrii/boykoandrii/output/github-contribution-grid-snake.svg?v=3" width="100%" alt="Snake eating my contributions">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boykoandrii/boykoandrii/output/github-contribution-grid-snake-dark.svg?v=3">
+  <img src="https://raw.githubusercontent.com/boykoandrii/boykoandrii/output/github-contribution-grid-snake.svg?v=3" width="100%" alt="Snake eating my contributions">
+</picture>
