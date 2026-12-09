@@ -78,4 +78,8 @@
   <a href="https://andriiboyko.com"><img src="https://cdn.simpleicons.org/googlechrome" height="28" alt="Website"></a>
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=boykoandrii&bg_color=0D1117&color=00ADD8&line=326CE5&point=00ADD8&area=true&area_color=00ADD8&hide_border=true&days=30&custom_title=Contribution%20activity" width="100%" alt="Contribution activity">
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:326CE5&height=100&section=footer" width="100%" alt="">
