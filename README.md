@@ -1,22 +1,19 @@
-<h1 align="center">Hey, 👋 I'm Andrii</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:326CE5&height=190&section=header&text=Hey,%20I%27m%20Andrii&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Principal%20Engineer%20and%20Solutions%20Architect&descSize=18&descAlignY=56" width="100%" alt="Hey, I'm Andrii">
 
 <p align="center">
-  <b>Principal Engineer and Solutions Architect</b><br>
-  🚀 Go · ☸️ Kubernetes · 🤖 AI systems
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00ADD8&center=true&vCenter=true&width=600&lines=Go+%7C+Kubernetes+%7C+AI+systems;Cloud+infrastructure+and+AI+integrations;E-commerce+%7C+Healthcare+%7C+Fintech+%7C+SaaS" alt="Go | Kubernetes | AI systems">
 </p>
 
 <p align="center">
   These days mostly Go, cloud infrastructure and AI integrations.<br>
-  I work directly with client teams, from architecture to production.<br>
   Background in e-commerce, healthcare, payments and fintech, multi-tenant SaaS and CRM.
 </p>
 
----
+<h3 align="center">🛠️ What I can help with</h3>
 
-### 🛠️ What I can help with
-
+<div align="center">
 <table>
-    <tr>
+  <tr>
     <td><b>⚙️ Backend</b></td>
     <td>
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
@@ -61,24 +58,24 @@
   <tr>
     <td><b>🗄️ Data</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Temporal-000000?style=flat-square&logo=temporal&logoColor=white" alt="Temporal">
-      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
       <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
+      <img src="https://img.shields.io/badge/Temporal-000000?style=flat-square&logo=temporal&logoColor=white" alt="Temporal">
     </td>
   </tr>
 </table>
+</div>
 
----
-
-### 📫 Let's connect
+<h3 align="center">📫 Let's connect</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/andriiboyko/"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn"></a>
   <a href="mailto:boykoandrii1@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="28" alt="Email"></a>
   <a href="https://discordapp.com/users/andrii80yk0"><img src="https://skillicons.dev/icons?i=discord" height="28" alt="Discord"></a>
-  <a href="https://dev.to/andriiboyko"><img src="https://skillicons.dev/icons?i=devto" height="28" alt="dev.to"></a>
   <a href="https://andriiboyko.com"><img src="https://cdn.simpleicons.org/googlechrome" height="28" alt="Website"></a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:326CE5&height=100&section=footer" width="100%" alt="">
