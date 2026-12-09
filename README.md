@@ -80,8 +80,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boykoandrii/boykoandrii/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/boykoandrii/boykoandrii/output/github-contribution-grid-snake.svg" width="100%" alt="Snake eating my contributions">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boykoandrii/boykoandrii/output/github-contribution-grid-snake-dark.svg?v=2">
+    <img src="https://raw.githubusercontent.com/boykoandrii/boykoandrii/output/github-contribution-grid-snake.svg?v=2" width="100%" alt="Snake eating my contributions">
   </picture>
 </p>
 
