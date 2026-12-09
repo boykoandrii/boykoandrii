@@ -7,6 +7,7 @@
 
 <p align="center">
   These days mostly Go, cloud infrastructure and AI integrations.<br>
+  I work directly with client teams, from architecture to production.<br>
   Background in e-commerce, healthcare, payments and fintech, multi-tenant SaaS and CRM.
 </p>
 
@@ -41,7 +42,7 @@
       <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
       <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS">
+      <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" alt="AWS">
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
       <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus">
       <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog">
