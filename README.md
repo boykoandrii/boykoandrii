@@ -77,5 +77,5 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andriiboyko/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boykoandrii1@gmail.com)
-[![Website](https://img.shields.io/badge/andriiboyko.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://andriiboyko.com)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://andriiboyko.com)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/andrii80yk0)
