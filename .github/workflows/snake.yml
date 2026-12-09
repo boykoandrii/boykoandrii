@@ -24,6 +24,12 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=#326CE5
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#00ADD8
 
+      - name: Trim empty space above and below the grid
+        run: |
+          sed -i 's|viewBox="-16 -32 880 192" width="880" height="192"|viewBox="-16 -16 880 144" width="880" height="144"|' dist/*.svg
+          grep -q 'viewBox="-16 -16 880 144"' dist/github-contribution-grid-snake.svg
+          grep -q 'viewBox="-16 -16 880 144"' dist/github-contribution-grid-snake-dark.svg
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
