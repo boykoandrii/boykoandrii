@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:326CE5&height=190&section=header&text=Hey,%20I%27m%20Andrii&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Principal%20Engineer%20and%20Solutions%20Architect&descSize=18&descAlignY=56" width="100%" alt="Hey, I'm Andrii">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:326CE5&height=190&section=header&text=Hey,%20I%27m%20Andrii&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Principal%20Software%20Engineer%20and%20Solutions%20Architect&descSize=18&descAlignY=56" width="100%" alt="Hey, I'm Andrii">
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00ADD8&center=true&vCenter=true&width=600&lines=Go+%7C+Kubernetes+%7C+AI+systems;Cloud+infrastructure+and+AI+integrations;E-commerce+%7C+Healthcare+%7C+Fintech+%7C+SaaS" alt="Go | Kubernetes | AI systems">
